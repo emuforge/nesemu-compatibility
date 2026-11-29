@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "nesemu",
+  "system": "nes",
+  "system_name": "Nintendo Entertainment System",
+  "about": "A Nintendo Entertainment System emulator in Rust.",
+  "source": "emuforge/nesemu",
+  "docs": "/nesemu/",
+  "media": "/nesemu-compatibility/"
+}
