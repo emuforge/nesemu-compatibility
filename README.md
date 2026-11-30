@@ -27,11 +27,21 @@ nothing.
   the pictures first. They are published when the pull request is merged.
 - **Names:** correct a title's name in `titles.json`. What else it is called
   goes in `aliases`, which the search uses. `"pictures": false` is for
-  real retail games for adults.
-- **Which games:** retail games only for now, and no pornographic ones
+  real retail games for adults, and for games whose pictures show something private,
+  such as a person's telephone number.
+- **Which games:** games that were sold for the console, licensed or not, and none
+  that are or could be pornographic
   ([rules](https://github.com/emuforge/harness/blob/main/guides/rules.md#games)).
 - **A title that breaks:** open an issue in
   [nesemu](https://github.com/emuforge/nesemu/issues).
 
-An unattended run never says more than that a title shows a picture. Never
-send game data, savestates or logs.
+What a run can say, and what was seen:
+
+| | |
+|---|---|
+| **Responds** | from the same moment, a run without input and runs with different buttons gave different pictures. It can be a menu |
+| **In game** | the same, with the directions, and somebody saw in the picture that it was the game. A demo that Start ends does not count |
+| **Playable** | a tool-assisted speedrun was played back in nesemu up to the game's ending, and somebody saw the ending. The page credits who made it |
+
+A game that has not been run to its end can still be playable. Never send game data, movies,
+savestates or logs.
