@@ -39,8 +39,8 @@ What a run can say, and what was seen:
 
 | | |
 |---|---|
-| **Responds** | from the same moment, a run without input and runs with different buttons gave different pictures. It can be a menu |
-| **In game** | the same, with the directions, and somebody saw in the picture that it was the game. A demo that Start ends does not count |
+| **Responds** | from the same moment, a run without input and runs with different buttons gave different pictures, or a person who played it says that the buttons worked. It can be a menu |
+| **In game** | the same, with the directions, and somebody saw in the picture that it was the game, or a person played the game. A demo that Start ends does not count |
 | **Playable** | a tool-assisted speedrun was played back in nesemu up to the game's ending, and somebody saw the ending. The page credits who made it |
 
 A game that has not been run to its end can still be playable. Never send game data, movies,
