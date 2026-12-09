@@ -1,6 +1,7 @@
 # nesemu's compatibility database
 
-What Nintendo Entertainment System titles do on [nesemu](https://github.com/emuforge/nesemu), shown on
+What Nintendo Entertainment System, Famicom and Famicom Disk System titles do on
+[nesemu](https://github.com/emuforge/nesemu), shown on
 [emuforge.org](https://emuforge.org/emulators/nesemu/). How it fits with the
 other repositories is in
 [forge](https://github.com/emuforge/forge#how-it-fits-together), which has

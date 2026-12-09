@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "nesemu",
   "system": "nes",
-  "system_name": "Nintendo Entertainment System",
-  "about": "A Nintendo Entertainment System emulator in Rust.",
+  "system_name": "NES / Famicom / Famicom Disk System",
+  "about": "A Nintendo Entertainment System, Famicom and Famicom Disk System emulator in Rust, with its own clean-room FDS BIOS.",
   "source": "emuforge/nesemu",
   "docs": "/nesemu/",
   "media": "/nesemu-compatibility/"
